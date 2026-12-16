@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="DriveOS — a smarter, cleaner driving experience. Explore the Android car launcher and download the latest release.">
+  <title>DriveOS — Your Car. Your OS.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="DriveOS home">
+      <span class="brand-mark">D</span><span>DRIVE<span class="brand-light">OS</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#features">Features</a><a href="#experience">Experience</a><a href="#download">Download</a><a href="#about">About</a>
+      <a class="nav-cta" href="#download">Get DriveOS <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> ANDROID AUTOMOTIVE EXPERIENCE</div>
+        <h1>Your car.<br><span class="gradient-text">Your OS.</span></h1>
+        <p class="hero-lead">A focused, modern interface designed to bring your drive, navigation and vehicle experience together.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download">Explore the download <span>↓</span></a>
+          <a class="button button-ghost" href="#features">Discover DriveOS <span>↗</span></a>
+        </div>
+        <div class="hero-meta"><span class="meta-line"></span><span>BUILT FOR THE DRIVE</span><span class="meta-separator">/</span><span>ANDROID</span></div>
+      </div>
+      <div class="hero-art" aria-label="Abstract automotive-inspired DriveOS visual">
+        <div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+        <div class="art-glow"></div>
+        <div class="car-scene">
+          <div class="scene-label scene-label-top">DRIVEOS <span>01 / INTERFACE</span></div>
+          <svg class="car-svg" viewBox="0 0 760 330" role="img" aria-label="Stylized side profile of a modern car">
+            <defs>
+              <linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0f2f4"/><stop offset=".42" stop-color="#8c969f"/><stop offset=".75" stop-color="#343b43"/><stop offset="1" stop-color="#c4cbd0"/></linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#657786"/><stop offset="1" stop-color="#111820"/></linearGradient>
+              <filter id="shadow"><feGaussianBlur stdDeviation="15"/></filter>
+            </defs>
+            <ellipse cx="385" cy="270" rx="270" ry="22" fill="#000" opacity=".7" filter="url(#shadow)"/>
+            <path d="M112 224 L135 181 Q150 164 206 153 L276 91 Q301 68 355 66 L478 69 Q515 72 549 111 L605 166 Q642 174 661 197 L670 228 Q671 246 648 250 L117 250 Q94 247 112 224Z" fill="url(#body)" stroke="#d8e0e5" stroke-opacity=".45" stroke-width="2"/>
+            <path d="M230 151 L293 98 Q311 84 356 83 L392 84 L392 151Z" fill="url(#glass)" stroke="#aab8c2" stroke-opacity=".5"/>
+            <path d="M405 84 L475 87 Q500 89 525 119 L555 151 L405 151Z" fill="url(#glass)" stroke="#aab8c2" stroke-opacity=".5"/>
+            <path d="M400 86 L400 151" stroke="#dce3e8" stroke-opacity=".45" stroke-width="3"/>
+            <path d="M142 184 Q238 165 335 166 L571 166" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/>
+            <path d="M125 217 Q350 230 652 215" fill="none" stroke="#111820" stroke-opacity=".65" stroke-width="8"/>
+            <path d="M600 180 L650 193 L658 207 L606 205Z" fill="#e8f1f5" opacity=".9"/>
+            <path d="M117 202 L151 190 L145 207 L113 216Z" fill="#dbe8ef" opacity=".75"/>
+            <circle cx="230" cy="244" r="48" fill="#101419" stroke="#737e87" stroke-width="5"/><circle cx="230" cy="244" r="29" fill="#68737c" stroke="#c1c8cd" stroke-width="4"/><circle cx="230" cy="244" r="10" fill="#1b2229"/>
+            <circle cx="555" cy="244" r="48" fill="#101419" stroke="#737e87" stroke-width="5"/><circle cx="555" cy="244" r="29" fill="#68737c" stroke="#c1c8cd" stroke-width="4"/><circle cx="555" cy="244" r="10" fill="#1b2229"/>
+            <path d="M176 246 Q230 202 284 246 M501 246 Q555 202 609 246" fill="none" stroke="#dce3e8" stroke-opacity=".5" stroke-width="2"/>
+          </svg>
+          <div class="scene-label scene-label-bottom"><span>DESIGNED AROUND THE DRIVE</span><span class="scene-coordinate">09° 35' N&nbsp; / &nbsp;76° 31' E</span></div>
+        </div>
+        <div class="floating-chip chip-one"><span class="chip-icon">◉</span><span><b>Navigation</b><small>Stay on course</small></span></div>
+        <div class="floating-chip chip-two"><span class="chip-icon">⌘</span><span><b>One interface</b><small>Your drive, organized</small></span></div>
+      </div>
+      <div class="hero-bottom"><span>01 — A NEW DRIVE EXPERIENCE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / THE IDEA</div>
+      <div class="intro-content">
+        <h2>Made for the road.<br><span class="muted">Designed around you.</span></h2>
+        <p>DriveOS is an Android-based car launcher project focused on a clean automotive interface. It brings essential driving experiences into a cohesive space, with a design language inspired by modern vehicle technology.</p>
+      </div>
+    </section>
+
+    <section class="features section-wrap" id="features">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / CAPABILITIES</div><h2>Everything in its<br><span class="muted">right place.</span></h2></div>
+        <p>A focused foundation for an evolving in-car experience. Feature availability depends on your device and the installed build.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-number">01</div><div class="feature-icon">⌖</div><h3>Navigation-first</h3><p>A clear visual space for route guidance and the road ahead.</p><div class="feature-graphic route-graphic"><span></span><span></span><span></span><i></i></div></article>
+        <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon">◇</div><h3>Automotive UI</h3><p>A modern interface with a considered layout and visual hierarchy.</p><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div></article>
+        <article class="feature-card"><div class="feature-number">03</div><div class="feature-icon">◈</div><h3>3D-ready vision</h3><p>A project direction exploring 3D vehicle and navigation presentation.</p><div class="wire-cube"><span></span></div></article>
+        <article class="feature-card feature-wide"><div class="feature-number">04</div><div class="wide-feature-content"><div class="feature-icon">⚙</div><h3>Built to evolve</h3><p>DriveOS is actively developed. New features, refinements and device compatibility improvements can arrive through future releases.</p></div><div class="evolve-orbit"><b>D</b><i></i></div></article>
+      </div>
+    </section>
+
+    <section class="experience section-wrap" id="experience">
+      <div class="experience-panel">
+        <div class="experience-copy"><div class="section-kicker">03 / THE EXPERIENCE</div><h2>A calmer cockpit.<br><span class="muted">A clearer drive.</span></h2><p>Thoughtful design is more than appearance. DriveOS aims to keep the interface readable, purposeful and ready for the driving environment.</p><a class="text-link" href="#download">Get the latest build <span>↗</span></a></div>
+        <div class="dashboard-preview">
+          <div class="dash-top"><span>DRIVEOS</span><span>MON 09:41&nbsp;&nbsp; ◉ 4G</span></div>
+          <div class="dash-main"><div class="dash-greeting">Good morning<span>Ready for the road?</span></div><div class="dash-speed"><strong>048</strong><small>KM/H</small></div></div>
+          <div class="dash-map"><div class="map-grid"></div><svg viewBox="0 0 500 180" preserveAspectRatio="none"><path d="M-10 145 C70 120 85 45 165 65 S260 145 325 90 S425 20 520 55" fill="none" stroke="#9db4c5" stroke-width="7" stroke-linecap="round"/><path d="M-10 145 C70 120 85 45 165 65 S260 145 325 90 S425 20 520 55" fill="none" stroke="#e8eef2" stroke-width="2" stroke-dasharray="4 8"/></svg><span class="map-pin">●</span></div>
+          <div class="dash-bottom"><span>◉&nbsp; Navigation</span><span>♫&nbsp; Media</span><span>⚙&nbsp; Settings</span></div>
+        </div>
+        <div class="panel-orbit"></div>
+      </div>
+      <p class="preview-note">Illustrative website concept — not a screenshot of the current application.</p>
+    </section>
+
+    <section class="download section-wrap" id="download">
+      <div class="download-card">
+        <div class="download-orb"><span>D</span></div>
+        <div class="section-kicker">04 / GET DRIVEOS</div>
+        <h2>Take the next<br><span class="gradient-text">step forward.</span></h2>
+        <p>Download the latest Android build and explore DriveOS on a compatible device.</p>
+        <a class="button button-primary download-button" id="downloadButton" href="https://github.com/MAPPS/DriveOS-Website/releases/latest/download/DriveOS.apk">Download DriveOS APK <span>↓</span></a>
+        <div class="download-details"><span><i></i> Android APK</span><span>Free download</span><span>GitHub Releases</span></div>
+        <p class="download-help">If the download does not start, <a href="https://github.com/MAPPS/DriveOS-Website/releases" target="_blank" rel="noopener">open the releases page</a>.</p>
+      </div>
+    </section>
+
+    <section class="disclaimer section-wrap">
+      <div class="disclaimer-mark">i</div><p><strong>Before installing:</strong> DriveOS is an independently developed project and is not affiliated with or endorsed by any vehicle manufacturer. Only install APKs from a source you trust. Android may ask you to allow installation from your browser or file manager. Review app permissions before use, and do not interact with the screen while driving.</p>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home"><span class="brand-mark">D</span><span>DRIVE<span class="brand-light">OS</span></span></a>
+    <span class="footer-copy">A smarter driving experience, in progress.</span>
+    <div class="footer-links"><a href="https://github.com/MAPPS" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/MAPPS/DriveOS-Website/releases" target="_blank" rel="noopener">Releases ↗</a></div>
+    <span class="copyright">© <span id="year"></span> DriveOS Project</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
